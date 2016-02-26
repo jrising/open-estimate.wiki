@@ -14,8 +14,6 @@ Examples:
 * examples: data for "real world" examples (also in http://dmas.berkeley.edu/)
 * simple: simple examples (used in the paper)
 
-This is a test: :math:`x^2`.
-
 Javascript Library:
 * javascript: Javascript libraries (currently the flot-to-canvas-to-svg conversion)
 * ext-js: Javascript written elsewhere but foundational to the DMAS javascript libraries
